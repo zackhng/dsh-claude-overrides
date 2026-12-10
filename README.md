@@ -6,12 +6,17 @@ turns fold, reasoning stays collapsed, and assistant answers stay visible.
 ## Apply on a PC
 
 1. Install DSH Desktop and `dsh-claude-style` in the desktop profile (`%USERPROFILE%\.dsh\profiles\desktop`).
-2. Run:
+2. Clone this repo (private; needs GitHub access):
+   ```
+   git clone https://github.com/zackhng/dsh-claude-overrides
+   cd dsh-claude-overrides
+   ```
+3. Run:
    ```
    powershell -ExecutionPolicy Bypass -File apply-overrides.ps1
    ```
    Add `-DryRun` to preview. Add `-ProfileDir "<path>"` for a non-default profile location.
-3. Restart DSH Desktop.
+4. Restart DSH Desktop.
 
 ## What it changes
 
