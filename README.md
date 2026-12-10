@@ -3,6 +3,10 @@
 Settings that make the DeepSeek Harness **desktop** conversation UI behave like Claude desktop:
 turns fold, reasoning stays collapsed, and assistant answers stay visible.
 
+## Screenshot
+
+![Conversation with the Claude overrides applied: reasoning collapsed, turns folded, answers visible](docs/screenshots/claude-overrides.png)
+
 ## Apply on a PC
 
 1. Install DSH Desktop and `dsh-claude-style` in the desktop profile (`%USERPROFILE%\.dsh\profiles\desktop`).
